@@ -20,7 +20,7 @@ The original `compact.csv` dataset was downloaded and stored in Google Drive bec
 The original dataset is not included in this GitHub repository due to GitHub's file upload limitations.
 
 The dataset was processed using Python in Google Colab. The analysis focuses on Italy between 1 January 2020 and 31 December 2023.
-google drive link `https://drive.google.com/drive/folders/1nDT84NCIAN34IIgg9-SO59TbGGiAuZgR?usp=sharing`
+**google drive link** https://drive.google.com/drive/folders/1nDT84NCIAN34IIgg9-SO59TbGGiAuZgR?usp=sharing
 
 The repository contains the relevant processed datasets, Python notebook, data-cleaning procedures and visualisations.
 
